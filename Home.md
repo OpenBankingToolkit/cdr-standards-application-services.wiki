@@ -1,0 +1,9 @@
+# Consumer Data Right (CDR)
+
+## About CDR
+CDR is a standard designed to give Australians greater control over their data, empowering customers to choose to share their data with trusted recipients only for the purposes that they have authorised.
+
+Here are some links you can follow to get up to speed with CDR;
+https://treasury.gov.au/consumer-data-right
+https://consumerdatastandards.org.au/
+https://algorithm.data61.csiro.au/data61s-role-in-creating-standards-for-the-consumer-data-right/
