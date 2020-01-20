@@ -7,3 +7,6 @@ Here are some links you can follow to get up to speed with CDR;
 https://treasury.gov.au/consumer-data-right  
 https://consumerdatastandards.org.au/  
 https://algorithm.data61.csiro.au/data61s-role-in-creating-standards-for-the-consumer-data-right/  
+
+UI specs:
+https://consumerdatastandards.org.au/wp-content/uploads/2019/11/CX-Guidelines-v1.0.1.pdf
