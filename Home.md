@@ -16,3 +16,5 @@ Registry docs: https://cdr-register.github.io/register/#introduction
 CDR docs: https://consumerdatastandardsaustralia.github.io/standards/
 
 UI specs: https://consumerdatastandards.org.au/wp-content/uploads/2019/11/CX-Guidelines-v1.0.1.pdf
+
+CDR consent proposal; https://github.com/ConsumerDataStandardsAustralia/standards/issues/99
